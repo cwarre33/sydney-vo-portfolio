@@ -215,14 +215,14 @@ window.PORTFOLIO = {
   // `upcoming`: studio and personal projects still in the works. `phase` is optional:
   // an index into `phases` (0 = Programming … 3 = Rendering) shows a tracker.
   upcoming: [
-    { title: 'The Clearing Behavioral Health Clinic', org: 'Studio project · ID 447 · Interior Design IV: Commercial II', tool: 'Revit' },
+    { title: 'The Clearing Behavioral Health Clinic', org: 'Studio project · ID 447 · Interior Design IV: Commercial II', tool: 'Revit · Enscape' },
     { title: 'Coastal Home', org: 'Personal project', tool: 'SketchUp' }
   ],
 
   // `toAdd`: finished projects whose case studies are still being written.
   // When one is ready, give it a full entry in `projects` and remove it here.
   toAdd: [
-    { title: 'Duplex Plan', course: 'ID 244 · Interior Design II', term: 'Spring 2024' },
+    { title: 'Duplex Residence', course: 'ID 244 · Interior Design II', term: 'Spring 2024' },
     { title: 'Bedroom Redesign', course: 'ID 243 · Process and Presentation', term: 'Fall 2024' },
     { title: 'Hotel Suite', course: 'ID 248 · Technology Applications I', term: 'Spring 2025' },
     { title: 'Lighting — Residential', course: 'ID 348 · Interior Lighting Design', term: 'Spring 2026' },
