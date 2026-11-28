@@ -212,12 +212,11 @@ window.PORTFOLIO = {
   ],
 
   // ----- In the studio --------------------------------------------------------
-  // `upcoming`: personal projects still in the works. `phase` is optional:
+  // `upcoming`: studio and personal projects still in the works. `phase` is optional:
   // an index into `phases` (0 = Programming … 3 = Rendering) shows a tracker.
   upcoming: [
-    { title: 'Law Firm', org: 'Personal project', tool: 'Revit' },
-    { title: 'Coastal Home', org: 'Personal project', tool: 'SketchUp' },
-    { title: 'Tea Bar Extension', org: 'Personal project · Potential', tool: 'Revit' }
+    { title: 'The Clearing Behavioral Health Clinic', org: 'Studio project · ID 447 · Interior Design IV: Commercial II', tool: 'Revit' },
+    { title: 'Coastal Home', org: 'Personal project', tool: 'SketchUp' }
   ],
 
   // `toAdd`: finished projects whose case studies are still being written.
