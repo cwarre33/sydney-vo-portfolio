@@ -216,7 +216,7 @@ window.PORTFOLIO = {
   // an index into `phases` (0 = Programming … 3 = Rendering) shows a tracker.
   upcoming: [
     { title: 'The Clearing Behavioral Health Clinic', org: 'Studio project · ID 447 · Interior Design IV: Commercial II', tool: 'Revit · Enscape' },
-    { title: 'Coastal Home', org: 'Personal project', tool: 'SketchUp' }
+    { title: 'Coastal Home', org: 'Personal project', tool: 'SketchUp · Enscape' }
   ],
 
   // `toAdd`: finished projects whose case studies are still being written.
