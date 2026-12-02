@@ -136,6 +136,13 @@
       html += '<section class="case-concept wrap"><h2 class="eyebrow">Finishes</h2>' + matsHtml + '</section>';
     }
 
+    if (p.clients && p.clients.length) {
+      html += '<section class="case-clients wrap"><h2 class="eyebrow">Meet the clients</h2><ul>' +
+        p.clients.map(function (c) {
+          return '<li><strong>' + esc(c[0]) + '</strong><p>' + esc(c[1]) + '</p></li>';
+        }).join('') + '</ul></section>';
+    }
+
     if (p.drivers && p.drivers.length) {
       html += '<section class="case-drivers wrap"><h2 class="eyebrow">Research drivers</h2><ul>' +
         p.drivers.map(function (d, i) { return '<li><span>' + pad(i + 1) + '</span><strong>' + esc(d[0]) + '</strong><p>' + esc(d[1]) + '</p></li>'; }).join('') +
@@ -145,7 +152,10 @@
     html += '<section class="case-process wrap"><h2 class="eyebrow">Process</h2><ol>' +
       p.process.map(function (s) {
         function fig(m) {
-          return '<figure><img src="' + esc(m[0]) + '" alt="' + esc(m[1]) + '" loading="lazy" data-zoom /><figcaption>' + esc(m[1]) + '</figcaption></figure>';
+          var src = m.src || m[0];
+          var cap = m.caption != null ? m.caption : m[1];
+          var cls = [m.color ? 'is-plate' : '', m.clear ? 'is-clear' : '', m.wide ? 'is-wide' : '', m.tall ? 'is-tall' : '', m.pair ? 'is-pair' : ''].filter(Boolean).join(' ');
+          return '<figure class="' + cls + '"><img src="' + esc(src) + '" alt="' + esc(cap) + '" loading="lazy" data-zoom /><figcaption>' + esc(cap) + '</figcaption></figure>';
         }
         var media = (s[2] || []).map(function (m) {
           if (!m.row) return fig(m);
@@ -164,7 +174,7 @@
     if (gallery.length) {
       html += '<section class="case-gallery wrap"><h2 class="eyebrow">Visuals</h2><div class="gallery">' +
         gallery.map(function (g) {
-          var cls = [g.wide ? 'is-wide' : '', g.tall ? 'is-tall' : '', g.contain ? 'is-drawing' : ''].join(' ').trim();
+          var cls = [g.wide ? 'is-wide' : '', g.tall ? 'is-tall' : '', g.contain ? 'is-drawing' : '', g.color ? 'is-plate' : '', g.render ? 'is-render' : ''].filter(Boolean).join(' ');
           return '<figure class="' + cls + '"><img src="' + esc(g.src) + '" alt="' + esc(g.caption) + '" loading="lazy" data-zoom /><figcaption>' + esc(g.caption) + '</figcaption></figure>';
         }).join('') + '</div></section>';
     }
@@ -186,8 +196,10 @@
       function mark() {
         var fig = img.closest('figure'), r = img.naturalWidth / img.naturalHeight;
         if (img.closest('.step-row')) return;
-        if (r > 1.9) fig.classList.add('is-wide');
-        else if (r < 0.85) fig.classList.add('is-tall');
+        if (!fig.classList.contains('is-pair')) {
+          if (r > 1.9) fig.classList.add('is-wide');
+          else if (r < 0.85) fig.classList.add('is-tall');
+        }
         // don't blow small drawings up past ~1.6x their real size
         img.style.maxWidth = Math.round(img.naturalWidth * 1.6) + 'px';
       }

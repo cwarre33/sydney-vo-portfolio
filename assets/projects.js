@@ -182,6 +182,61 @@ window.PORTFOLIO = {
       boards: [17, 18, 19]
     },
     {
+      slug: 'duplex-residence',
+      title: 'Duplex Residence',
+      kind: 'Residential duplex',
+      course: 'ID 244 · Interior Design II',
+      year: 'Spring 2024',
+      software: ['SketchUp'],
+      facts: [['Homes', 'Nguyen and Moon']],
+      cover: 'assets/duplex/ensuite-perspective.png?v=2',
+      coverAlt: 'Perspective of the Nguyen ensuite, with a textured light wall above a dark wainscot, a wall-mounted grab bar, and a shower with a bench seat',
+      summary: 'Two homes in one duplex, planned for low vision, aging in place, and the family next door.',
+      description: [
+        'This is a speculative duplex for two households in the same family. One side is for Allen and Vivian Nguyen, who are settling into a house that has to stay comfortable as they age, and safe for Vivian, who is visually impaired. The other is for their daughter Lucina Moon, her husband Sebastian, and their son Leo.',
+        'The work starts with the original plans and an adjacency study, then tests a new room mix with block diagrams and a dimensioned stair. Each home gets a final plan and a finish plan. The Nguyen side is carried further, into specifications and an ensuite designed for contrast, reach, and a clear path through the room.'
+      ],
+      concept: 'Two homes, one duplex, planned around the people who will live there. The Nguyen residence supports low vision and aging in place with tactile surfaces, stronger contrast, layered light, and room to move. Next door, the Moon residence makes space for cooking, design work, and a quieter room Leo can count on. Universal design is what the two homes share: kitchens you can work in, circulation that stays clear, and rooms that can change as the family does.',
+      clients: [
+        ['Allen Nguyen', 'A retired chemistry professor and a grandfather who gardens and is learning new languages. He wants a calm house, with rooms that match a quieter pace.'],
+        ['Vivian Nguyen', 'A retired restaurant owner who still loves to cook, and who is visually impaired. Her kitchen and bath follow ADA and universal-design standards, with clear contrast, reachable storage, and space to move, so she can keep cooking.'],
+        ['Lucina Moon', 'Allen and Vivian’s daughter, and a restaurant owner who crochets, reads, and cooks. She wants that same calm, and a kitchen she can work in for a long stretch without strain.'],
+        ['Sebastian Moon', 'Lucina’s husband, a freelance graphic designer and architect who builds models, draws, and collects figures. He needs a home office and storage that can hold a project without taking over the house.'],
+        ['Leo Moon', 'Lucina and Sebastian’s son. He is autistic, and he reads about whales and penguins. His room is a quiet, predictable place for those interests.']
+      ],
+      process: [
+        ['Programming', 'Started from the existing duplex, a mirrored pair of homes, and mapped which rooms need to touch and which should stay apart.', [
+          { src: 'assets/duplex/original-first.png', caption: 'First floor. Two mirrored homes share a party wall, with family rooms, kitchens, and garages.', pair: true },
+          { src: 'assets/duplex/original-second.png', caption: 'Second floor. Bedrooms, baths, and lofts sit above, still mirrored across the party wall.', pair: true },
+          { src: 'assets/duplex/adjacency-first.png', caption: 'First-floor adjacencies. Filled dots are primary relationships, open dots are secondary, and lines mark rooms that should not share a wall.', pair: true },
+          { src: 'assets/duplex/adjacency-second.png', caption: 'Second-floor adjacencies. Suites stay with their baths, and the bedrooms stay off the stair.', pair: true }
+        ]],
+        ['Schematic Design', 'Block diagrams test a new room mix on the same shell, and a stair section checks rise, run, and headroom before the plans are final.', [
+          { src: 'assets/duplex/block-first.png', caption: 'First-floor block diagram. The shell stays, and each side keeps a family room, kitchen, and garage.', pair: true },
+          { src: 'assets/duplex/block-second.png', caption: 'Second-floor block diagram. The Moon side trades a guest room for a child’s room and gives Sebastian a home office.', pair: true },
+          { src: 'assets/duplex/stairs.png', caption: 'Stair section, with rise, run, and headroom dimensioned so the upper floor can take a stair lift later.', wide: true }
+        ]],
+        ['Design Development', 'Each side gets a dimensioned plan and a finish plan. Hardwood marks the rooms where the family gathers and cooks, carpet marks the private rooms, and the garage and carport stay concrete. The Nguyen ensuite is then specified for low vision and aging in place.', [
+          { src: 'assets/duplex/nguyen-first.png', caption: 'Nguyen first floor, dimensioned. Suite 1, the family room, and the kitchen lead the plan.', pair: true },
+          { src: 'assets/duplex/nguyen-second.png', caption: 'Nguyen second floor, dimensioned. A guest bedroom, loft, and home office share the upper level.', pair: true },
+          { src: 'assets/duplex/nguyen-first-finish.png', caption: 'Nguyen first-floor finishes. Hardwood in the family room, dining, and kitchen. Carpet in the suite. Concrete in the garage and carport.', pair: true, color: true },
+          { src: 'assets/duplex/nguyen-second-finish.png', caption: 'Nguyen second-floor finishes. Carpet in the guest bedroom, loft, and home office, with hardwood in the laundry.', pair: true, color: true },
+          { src: 'assets/duplex/moon-first.png', caption: 'Moon first floor, dimensioned. The plan mirrors the Nguyen shell, with the garage, family room, and suite.', pair: true },
+          { src: 'assets/duplex/moon-second.png', caption: 'Moon second floor, dimensioned. A child’s room, loft, and home office take the place of the guest suite.', pair: true },
+          { src: 'assets/duplex/moon-first-finish.png', caption: 'Moon first-floor finishes, using the same hardwood, carpet, and concrete as the Nguyen side.', pair: true, color: true },
+          { src: 'assets/duplex/moon-second-finish.png?v=4', caption: 'Moon second-floor finishes, so the two homes still feel like a pair.', pair: true, color: true },
+          { src: 'assets/duplex/nguyen-specs-1.png', caption: 'Nguyen specifications. The finish in front is a light textured wallpaper, set above a dark wall for contrast. Fixtures include a wall-mounted sink, grab bars, a folding shower seat, and a stair lift.', wide: true, clear: true },
+          { src: 'assets/duplex/nguyen-specs-2.png', caption: 'The rest of the Nguyen ensuite: shower tile, a sliding shower door, the vanity mirror, and the vanity light.', wide: true, clear: true }
+        ]]
+      ],
+      gallery: [
+        { src: 'assets/duplex/ensuite-perspective.png?v=2', caption: 'Ensuite, perspective. The light texture in front of the dark wainscot is the finish meant to be read first, by eye and by touch. A grab bar and a shower bench keep the room usable from a seated position.', render: true, color: true },
+        { src: 'assets/duplex/ensuite-top.png?v=2', caption: 'Ensuite, top view. The toilet, shower, and wall-mounted sink sit on one open path, with grab bars and a folding seat inside the shower.', render: true, color: true },
+        { src: 'assets/duplex/ensuite-elevation-1.png?v=2', caption: 'Elevation at the vanity. Textured wallpaper over a dark wall gives Vivian stronger contrast, and the sink is wall-mounted so a wheelchair can pull up to it.', render: true, color: true },
+        { src: 'assets/duplex/ensuite-elevation-2.png?v=2', caption: 'Elevation at the shower. A bench seat, handheld shower, and grab bars keep the shower usable while seated, and the sliding door stays out of the turning path.', render: true, color: true }
+      ]
+    },
+    {
       slug: 'interior-design-office',
       title: 'Interior Design Office',
       kind: 'Commercial office',
@@ -222,7 +277,6 @@ window.PORTFOLIO = {
   // `toAdd`: finished projects whose case studies are still being written.
   // When one is ready, give it a full entry in `projects` and remove it here.
   toAdd: [
-    { title: 'Duplex Residence', course: 'ID 244 · Interior Design II', term: 'Spring 2024' },
     { title: 'Bedroom Redesign', course: 'ID 243 · Process and Presentation', term: 'Fall 2024' },
     { title: 'Hotel Suite', course: 'ID 248 · Technology Applications I', term: 'Spring 2025' },
     { title: 'Lighting — Residential', course: 'ID 348 · Interior Lighting Design', term: 'Spring 2026' },
